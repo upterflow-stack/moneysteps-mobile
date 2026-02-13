@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# generated native folders
+/android
+/ios
