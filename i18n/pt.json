@@ -1,0 +1,14 @@
+{
+  "auth": {
+    "loginTitle": "Bem-vindo de volta",
+    "registerTitle": "Criar conta",
+    "loginButton": "Entrar",
+    "registerButton": "Ir para cadastro"
+  },
+  "dashboard": {
+    "parentTitle": "Painel dos pais",
+    "childTitle": "Painel da crianca",
+    "goChild": "Abrir painel da crianca",
+    "logout": "Sair"
+  }
+}

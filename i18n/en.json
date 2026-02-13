@@ -1,0 +1,14 @@
+{
+  "auth": {
+    "loginTitle": "Welcome back",
+    "registerTitle": "Create account",
+    "loginButton": "Login",
+    "registerButton": "Go to register"
+  },
+  "dashboard": {
+    "parentTitle": "Parent dashboard",
+    "childTitle": "Child dashboard",
+    "goChild": "Open child dashboard",
+    "logout": "Logout"
+  }
+}
